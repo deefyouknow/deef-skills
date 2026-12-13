@@ -25,6 +25,7 @@ Choose **Remove installed skills** in the CLI to remove selected skills from an 
 | `coding-style` | Consistent, maintainable code across languages |
 | `deef-setup-agent` | Project agent instructions and task-based file navigation |
 | `minecraft-bedrock-native-macos-arm64` | Running and repairing native Bedrock on Apple Silicon with the custom runtime |
+| `multi-agent-hub` | Set up, harmonize, or join a repo's `AGENTS.md` hub with `.ai/STATE.md` turn lock |
 | `readable-markdown` | Making raw Markdown files easier to read in an editor or terminal |
 | `react-tailwind-ui-system` | Reusable React and Tailwind interface design |
 | `system-architecture` | System design, backend, databases, embedded work, testing, and API security |
